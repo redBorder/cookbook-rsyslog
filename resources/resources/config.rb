@@ -1,7 +1,7 @@
 # Cookbook:: rsyslog
 # Resource:: configure
 
-actions :add, :register, :deregister, :remove
+actions :add, :remove
 default_action :add
 
 attribute :enable_tls, kind_of: [TrueClass, FalseClass], default: true
