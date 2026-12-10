@@ -1,3 +1,9 @@
+<% if @remote_input == false %>
+# redborder-syslog2kafka receives the remote syslog on 514: rsyslog only keeps the
+# local events (alarms, inventory, backup jobs) the web interface sends to 127.0.0.1
+module(load="imudp")
+input(type="imudp" address="127.0.0.1" port="<%= node["redborder"]["rsyslog"]["udp_port"] %>")
+<% else %>
 <% if node["redborder"]["rsyslog"]["enable_tcp"] %>
 #TCP configuration
 $ModLoad imtcp
@@ -24,4 +30,5 @@ $InputTCPServerRun <%= node["redborder"]["rsyslog"]["tcp_port"] %>
 module(load="imudp")
 input(type="imudp" port="<%= node["redborder"]["rsyslog"]["udp_port"] %>")
 $UDPServerAddress 0.0.0.0
+<% end %>
 <% end %>

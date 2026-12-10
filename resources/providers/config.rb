@@ -15,6 +15,10 @@ action :add do
     cdomain = node['redborder']['cdomain']
     vault_nodes = new_resource.vault_nodes
     ips_nodes = new_resource.ips_nodes
+    remote_input = new_resource.remote_input
+
+    # redborder-syslog2kafka sends the vault sensors to kafka: only cep, which logs locally, stays here
+    vault_nodes = vault_nodes.select { |vault_node| vault_node['rbname'] == 'CEP' } unless remote_input
 
     # Get vault and cep nodes
 
@@ -140,6 +144,7 @@ action :add do
       mode '0644'
       retries 2
       notifies :restart, 'service[rsyslog]', :delayed
+      variables(remote_input: remote_input)
     end
 
     template "#{config_dir}/02-general.conf" do
