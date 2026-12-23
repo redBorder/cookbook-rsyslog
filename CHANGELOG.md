@@ -1,6 +1,11 @@
 cookbook-rsyslog CHANGELOG
 ===============
 
+## 4.1.0
+
+  - Juan Soto
+    - [361d1fa] Add remote_input to leave the remote syslog to redborder-syslog2kafka
+
 ## 4.0.0
 
   - Miguel Negrón
