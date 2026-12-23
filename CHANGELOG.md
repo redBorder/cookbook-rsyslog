@@ -1,6 +1,14 @@
 cookbook-rsyslog CHANGELOG
 ===============
 
+## 4.0.0
+
+  - Miguel Negrón
+    - [e30a6ec] Merge pull request #44 from redBorder/improvement/#27292_remove_consul
+  - manegron
+    - [e30a6ec] Merge pull request #44 from redBorder/improvement/#27292_remove_consul
+    - [f261d99] Remove consul dependencies
+
 ## 3.6.0
 
   - Miguel Negrón
