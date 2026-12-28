@@ -1,6 +1,13 @@
 cookbook-rsyslog CHANGELOG
 ===============
 
+## 4.1.1
+
+  - Miguel Negrón
+    - [bde8607] Merge pull request #47 from redBorder/feature/sbom
+  - manegron
+    - [bde8607] Generate the SBOM and the vulnerability report of each release
+
 ## 4.1.0
 
   - Juan Soto
