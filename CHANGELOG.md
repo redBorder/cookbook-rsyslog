@@ -1,6 +1,13 @@
 cookbook-rsyslog CHANGELOG
 ===============
 
+## 4.1.2
+
+  - Miguel Negrón
+    - [8e02bcc] Merge pull request #48 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [5572603] Pin the CI tools and restrict the workflow token
+
 ## 4.1.1
 
   - Miguel Negrón
