@@ -1,6 +1,13 @@
 cookbook-rsyslog CHANGELOG
 ===============
 
+## 4.1.3
+
+  - Miguel Negrón
+    - [2d490f5] Merge pull request #52 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [f3f253d] Update the pinned actions to their Node 24 versions
+
 ## 4.1.2
 
   - Miguel Negrón
