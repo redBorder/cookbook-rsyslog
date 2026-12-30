@@ -1,6 +1,13 @@
 cookbook-rsyslog CHANGELOG
 ===============
 
+## 4.1.4
+
+  - Miguel Negrón
+    - [3045910] Merge pull request #53 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [90b57e6] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 4.1.3
 
   - Miguel Negrón
